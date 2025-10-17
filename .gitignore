@@ -1,0 +1,22 @@
+# dossiers à ignorer
+node_modules/
+dist/
+build/
+out/
+.coverage/
+
+# fichiers générés automatiquement
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# fichiers spécifiques aux IDE ou éditeurs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# fichiers sensibles ou de configuration
+.env
